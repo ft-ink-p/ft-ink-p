@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="216" viewBox="0 0 790 216" role="img" aria-labelledby="title desc">
+  <title id="title">Contribuciones por semana</title>
+  <desc id="desc">El gráfico se completará en la primera ejecución de GitHub Actions.</desc>
+  <rect x="1" y="1" width="788" height="214" rx="20" fill="#101722" stroke="#303B53" stroke-width="2"/>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="30" y="35" width="8" height="24" rx="4" fill="#B8A8FF"/>
+    <text x="54" y="55" fill="#F1F5FF" font-size="26" font-weight="700">Contribuciones por semana</text>
+    <text x="54" y="99" fill="#A7B5CD" font-size="18">Los datos de las últimas 12 semanas se cargarán con GitHub Actions.</text>
+  </g>
+  <path d="M54 151h681 M54 174h681" fill="none" stroke="#303B53" stroke-dasharray="4 6"/>
+</svg>

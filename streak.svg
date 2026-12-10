@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="176" viewBox="0 0 790 176" role="img" aria-labelledby="title desc">
+  <title id="title">Racha de GitHub de ft-ink-p</title>
+  <desc id="desc">La tarjeta se actualizará cuando GitHub Actions genere las primeras estadísticas.</desc>
+  <rect x="1" y="1" width="788" height="174" rx="18" fill="#101722" stroke="#303B53" stroke-width="2"/>
+  <circle cx="88" cy="88" r="39" fill="#1D2A28" stroke="#BDF974" stroke-width="2"/>
+  <path d="m90 63-16 26h12l-1 23 17-29H90z" fill="#BDF974"/>
+  <text x="150" y="78" fill="#F1F5FF" font-size="24" font-weight="700" font-family="system-ui, sans-serif">Racha de contribuciones</text>
+  <text x="150" y="108" fill="#A7B5CD" font-size="16" font-family="system-ui, sans-serif">Pendiente de la primera ejecución en GitHub Actions.</text>
+</svg>

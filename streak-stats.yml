@@ -1,0 +1,50 @@
+name: Actualizar actividad del perfil
+
+"on":
+  schedule:
+    - cron: "0 3 * * *"
+      timezone: "America/Bogota"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/streak-stats.yml"
+      - "profile/update_activity.py"
+  workflow_dispatch:
+
+concurrency:
+  group: profile-streak
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Generar gráfico y resumen de actividad
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 profile/update_activity.py
+
+      - name: Generar tarjeta de racha
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: 'user=${{ github.repository_owner }}&locale=es&timezone=America%2FBogota&card_width=790&card_height=176&border_radius=18&background=101722&border=303B53&stroke=303B53&ring=BDF974&fire=BDF974&currStreakNum=F1F5FF&currStreakLabel=BDF974&sideNums=F1F5FF&sideLabels=B8A8FF&dates=A7B5CD&short_numbers=true&disable_animations=true'
+          path: profile/streak.svg
+
+      - name: Guardar actividad si cambió
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md profile/streak.svg profile/activity.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Actualizar actividad del perfil"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
