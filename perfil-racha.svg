@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="790" height="330" viewBox="0 0 790 330" role="img" aria-labelledby="title desc">
 <title id="title">Racha y actividad diaria de GitHub</title>
-<desc id="desc">Racha actual de 1 día, mejor racha de 4 días y 85 contribuciones en los últimos 365 días.</desc>
+<desc id="desc">Racha actual de 1 día, mejor racha de 4 días y 83 contribuciones en los últimos 365 días.</desc>
 <rect x="1" y="1" width="788" height="328" rx="23" fill="#101722" stroke="#354361"/>
 <g font-family="Segoe UI, DejaVu Sans, sans-serif">
 <rect x="29" y="29" width="8" height="24" rx="4" fill="#C4FA80"/>
@@ -13,7 +13,7 @@
 <text x="291" y="104" fill="#B9A9FF" font-size="26" font-weight="700">4 días</text>
 <text x="291" y="127" fill="#C9D5E9" font-size="14">Mejor racha</text>
 <rect x="523" y="70" width="235" height="72" rx="12" fill="#1C2940" stroke="#354361"/>
-<text x="538" y="104" fill="#80DDEB" font-size="26" font-weight="700">85</text>
+<text x="538" y="104" fill="#80DDEB" font-size="26" font-weight="700">83</text>
 <text x="538" y="127" fill="#C9D5E9" font-size="14">Contribuciones</text>
 <text x="66" y="166" fill="#AAB9D3" font-size="13">jun</text>
 <rect x="66" y="176" width="19" height="13" rx="3" fill="#27354C"><title>2026-06-15: 0</title></rect>
@@ -200,7 +200,7 @@
 <rect x="716" y="176" width="19" height="13" rx="3" fill="#C4FA80"><title>2026-12-07: 12</title></rect>
 <rect x="716" y="193" width="19" height="13" rx="3" fill="#6C9754"><title>2026-12-08: 3</title></rect>
 <rect x="716" y="210" width="19" height="13" rx="3" fill="#27354C"><title>2026-12-09: 0</title></rect>
-<rect x="716" y="227" width="19" height="13" rx="3" fill="#6C9754"><title>2026-12-10: 4</title></rect>
+<rect x="716" y="227" width="19" height="13" rx="3" fill="#9BCB65"><title>2026-12-10: 6</title></rect>
 <text x="30" y="187" fill="#AAB9D3" font-size="12">Lun</text>
 <text x="30" y="221" fill="#AAB9D3" font-size="12">Mié</text>
 <text x="30" y="255" fill="#AAB9D3" font-size="12">Vie</text>
