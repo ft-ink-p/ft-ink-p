@@ -1,0 +1,41 @@
+name: Actualizar racha del perfil
+
+"on":
+  schedule:
+    - cron: "17 3 * * *"
+      timezone: "America/Bogota"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/streak-stats.yml"
+      - "update_profile_streak.py"
+
+concurrency:
+  group: profile-streak
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Generar la tarjeta
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 update_profile_streak.py
+      - name: Publicar la tarjeta cuando cambie
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- perfil-racha.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Actualizar racha diaria"
+          git pull --rebase origin main
+          git push origin HEAD:main
