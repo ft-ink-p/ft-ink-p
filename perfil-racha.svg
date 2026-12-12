@@ -5,7 +5,7 @@
 <g font-family="Segoe UI, DejaVu Sans, sans-serif">
 <rect x="29" y="29" width="8" height="24" rx="4" fill="#C4FA80"/>
 <text x="53" y="49" fill="#F4F6FF" font-size="27" font-weight="700">Racha diaria</text>
-<text x="760" y="46" fill="#AAB9D3" font-size="15" text-anchor="end">365 días · 10 dic 2026</text>
+<text x="760" y="46" fill="#AAB9D3" font-size="15" text-anchor="end">365 días · 11 dic 2026</text>
 <rect x="29" y="70" width="235" height="72" rx="12" fill="#1C2940" stroke="#354361"/>
 <text x="44" y="104" fill="#C4FA80" font-size="26" font-weight="700">1 día</text>
 <text x="44" y="127" fill="#C9D5E9" font-size="14">Racha actual</text>
@@ -201,6 +201,7 @@
 <rect x="716" y="193" width="19" height="13" rx="3" fill="#6C9754"><title>2026-12-08: 3</title></rect>
 <rect x="716" y="210" width="19" height="13" rx="3" fill="#27354C"><title>2026-12-09: 0</title></rect>
 <rect x="716" y="227" width="19" height="13" rx="3" fill="#9BCB65"><title>2026-12-10: 6</title></rect>
+<rect x="716" y="244" width="19" height="13" rx="3" fill="#27354C"><title>2026-12-11: 0</title></rect>
 <text x="30" y="187" fill="#AAB9D3" font-size="12">Lun</text>
 <text x="30" y="221" fill="#AAB9D3" font-size="12">Mié</text>
 <text x="30" y="255" fill="#AAB9D3" font-size="12">Vie</text>
